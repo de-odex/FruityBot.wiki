@@ -9,6 +9,5 @@ Commands are:
 * `!with (HD)(FL)` - Displays the pp at indicated mods for the map you last did /np for
 * `!r` - ***COMING SOON*** - Recommends a map to you, using your top plays
 * `!h`/`!help` - Sends you a link to this page
-* `!f`/`!faq` - Sends you some FAQs with answers
 * `!uptime` - Sends you the uptime of the bot
 * `!time` - Sends the local time of the bot. Never useful, just added it in from boredom
