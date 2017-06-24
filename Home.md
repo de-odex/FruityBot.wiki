@@ -12,5 +12,6 @@ Commands are:
 * `!uptime` - Sends you the uptime of the bot
 * `!time` - Sends the local time of the bot. Never useful, just added it in from boredom
 * `!botreport (text)` - Sends me a log file with text you include
+
 TO-DO:
 * `!r` - ***COMING SOON*** - Recommends a map to you, using your top plays
