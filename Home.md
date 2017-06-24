@@ -8,7 +8,9 @@ Commands are:
 * `!acc (acc) [(combo)x (miss)m|(score)s]`  - Displays the pp at indicated variables for the map you last did /np for
 * `!with (HD)(FL)` - Displays the pp at indicated mods for the map you last did /np for (*NOT WORKING*)
 * `!set [mode] [catch|mania]` - Set's your /np mode when you /np a standard map
-* `!r` - ***COMING SOON*** - Recommends a map to you, using your top plays
 * `!h` - Sends you a link to this page
 * `!uptime` - Sends you the uptime of the bot
 * `!time` - Sends the local time of the bot. Never useful, just added it in from boredom
+
+TO-DO:
+* `!r` - ***COMING SOON*** - Recommends a map to you, using your top plays
