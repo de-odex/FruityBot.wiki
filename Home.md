@@ -1,6 +1,6 @@
 oh hi there.
 
-FruitBot is a bot for osu!'s IRC server that messages the user the projected performance points they can get with certain variables.
+FruityBot is a bot for osu!'s IRC server that messages the user the projected performance points they can get with certain variables.
 
 ---
 Commands are:
