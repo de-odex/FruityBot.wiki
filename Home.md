@@ -6,10 +6,10 @@ FruityBot is a bot for osu!'s IRC server that messages the user the projected pe
 ---
 Commands are:
 * `/np` - Displays the pp at varying accuracies and full combo/varying scores for the map you were listening to
-* `!acc [(acc) (combo)x (miss)m | (score)s | (acc) (miss)m]`  - Displays the pp at indicated variables for the map you last did /np for
-  * example (catch): `!acc 99.5 265x 5m`
+* `!acc [(acc)[%] (combo)x (miss)m | (score)s | (acc)[%] (miss)m]`  - Displays the pp at indicated variables for the map you last did /np for
+  * example (catch): `!acc 99.5% 265x 5m`
   * example (mania): `!acc 875342s`
-  * example (taiko): `!acc 91 30m`
+  * example (taiko): `!acc 91% 30m`
 * `!with (mods)` - Displays the pp at indicated mods for the map you last did /np for
   * example: `!with hdfl`
 * `!set [mode [catch|mania|taiko]]` - Sets your gamemode when you /np a standard map
